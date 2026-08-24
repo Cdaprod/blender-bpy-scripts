@@ -1,0 +1,12 @@
+{
+  "name": "blender-bpy-scripts",
+  "version": "0.1.0",
+  "target_blender": "5.2 LTS",
+  "tools": [
+    "voronoi_surface",
+    "black_diamond_facets",
+    "selection_mask",
+    "debug_dump",
+    "addon_ui"
+  ]
+}
